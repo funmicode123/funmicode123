@@ -49,7 +49,7 @@ I am a results-driven software engineer with experience building scalable, secur
  
 
  📊 GitHub stats
-![funmicode123's GitHub stats](https://github-readme-stats.vercel.app/api?username=sanni-funmilola&show_icons=true&theme=radical)
+![funmicode123 GitHub stats](https://github-readme-stats.vercel.app/api?username=sanni-funmilola&show_icons=true&theme=radical)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sanni-funmilola&layout=compact&theme=radical)
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=sanni-funmilola&theme=radical)
 
